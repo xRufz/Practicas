@@ -97,7 +97,7 @@ d) Reemplazar completamente la sintaxis XML en la documentación.
 ¿Cómo se crea un encabezado de nivel 1 (el más grande) en Markdown?
 
 a) Utilizando dos asteriscos (\*\*) al principio de la línea.
-b) Escribiendo <h1> al principio de la línea.
+b) Escribiendo "<h1>" al principio de la línea.
 c) Utilizando el símbolo de almohadilla (#) al principio de una línea.
 d) Encerrando el texto entre comillas invertidas (`).
 
